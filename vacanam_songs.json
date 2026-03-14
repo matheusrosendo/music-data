@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "a-roupa",
+    "title": "A Roupa",
+    "bandName": "Vacanam",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b273fd17bfc7f62a7963893e9882",
+    "releaseDate": "2019-05-28",
+    "year": 2019,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/6FDUR68ixkHFEDFFVmyY4P",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/6FDUR68ixkHFEDFFVmyY4P",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "sol-na-areia",
+    "title": "Sol Na Areia",
+    "bandName": "Vacanam",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b2731e23be347151c6415bc61b89",
+    "releaseDate": "2019-05-07",
+    "year": 2019,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/6m8dAoqgmedFrjaa0Y0RaR",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/6m8dAoqgmedFrjaa0Y0RaR",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "geada",
+    "title": "Geada",
+    "bandName": "Vacanam",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b2731e23be347151c6415bc61b89",
+    "releaseDate": "2019-05-07",
+    "year": 2019,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/3d94nFiVHvswE51wF7sMnl",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/3d94nFiVHvswE51wF7sMnl",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "mandingueira",
+    "title": "Mandingueira",
+    "bandName": "Vacanam",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b2731e23be347151c6415bc61b89",
+    "releaseDate": "2019-05-07",
+    "year": 2019,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/1f0JZUV2ni0p8H4YgqJW8V",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/1f0JZUV2ni0p8H4YgqJW8V",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "roca-sales",
+    "title": "Roca Sales",
+    "bandName": "Vacanam",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b2731e23be347151c6415bc61b89",
+    "releaseDate": "2019-05-07",
+    "year": 2019,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/20WyD20NiWshlw8jvgF7JH",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/20WyD20NiWshlw8jvgF7JH",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "assunto-complexo",
+    "title": "Assunto Complexo",
+    "bandName": "Vacanam",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b2731e23be347151c6415bc61b89",
+    "releaseDate": "2019-05-07",
+    "year": 2019,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/2m0AN3A1tOOBZzlVOBfYcb",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/2m0AN3A1tOOBZzlVOBfYcb",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  }
+]

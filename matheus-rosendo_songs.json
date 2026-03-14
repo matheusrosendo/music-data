@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "pistache-com-gergelim",
+    "title": "Pistache Com Gergelim",
+    "bandName": "Matheus Rosendo",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b273b035a88ef3be564eeb595a63",
+    "releaseDate": "2022-05-11",
+    "year": 2022,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/01R0meid1IuuvdSKPidgD6",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/01R0meid1IuuvdSKPidgD6",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "o-anjo-e-o-diabo",
+    "title": "O Anjo e o Diabo",
+    "bandName": "Matheus Rosendo",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b27328721e588d2775e78198d6fa",
+    "releaseDate": "2022-01-31",
+    "year": 2022,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/5RUw1M0P3Dxap5501ZKYqt",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/5RUw1M0P3Dxap5501ZKYqt",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  },
+  {
+    "slug": "gangsta",
+    "title": "Gangsta",
+    "bandName": "Matheus Rosendo",
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b273e0ff7b678e432f510e207609",
+    "releaseDate": "2020-12-15",
+    "year": 2020,
+    "streaming": {
+      "spotify": "https://open.spotify.com/track/4ZqEEwzDkVbrHfVP1uqWYm",
+      "spotifyEmbed": "https://open.spotify.com/embed/track/4ZqEEwzDkVbrHfVP1uqWYm",
+      "appleMusic": ""
+    },
+    "youtubeVideoId": "",
+    "lyrics": "[Letras em breve]",
+    "credits": {
+      "producer": "",
+      "musicPublisher": "",
+      "lyricist": "",
+      "composer": ""
+    }
+  }
+]
