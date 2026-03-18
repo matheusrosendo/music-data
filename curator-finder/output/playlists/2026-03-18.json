@@ -1,0 +1,666 @@
+{
+  "searchDate": "2026-03-18",
+  "totalPlaylists": 41,
+  "playlists": [
+    {
+      "id": "3hQ1RLnsnbMO8nJO4g7w7Q",
+      "name": "Appalachian Bluegrass",
+      "description": "Homestyle Appalachian Mountain Music",
+      "followerCount": 30176,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/3hQ1RLnsnbMO8nJO4g7w7Q",
+      "curator": {
+        "id": "xjqwkv27tbr4yelue3dvubjvi",
+        "displayName": "TC Huff",
+        "profileUrl": "https://open.spotify.com/user/xjqwkv27tbr4yelue3dvubjvi",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "0ovhyZHUmpV3dDJrPXyrA2",
+      "name": "Indie Folk Brasil",
+      "description": "Nova MPB, Indie Nacional, Folk Nacional, Folk Rock",
+      "followerCount": 526,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/0ovhyZHUmpV3dDJrPXyrA2",
+      "curator": {
+        "id": "0mz1mi6t7gtmimnyx1ybcnv5n",
+        "displayName": "Murilo",
+        "profileUrl": "https://open.spotify.com/user/0mz1mi6t7gtmimnyx1ybcnv5n",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "10zTuwvHGZQ5lHyYpiSToX",
+      "name": "Músicas de Aniversário",
+      "description": "🎉 Trilha sonora perfeita para aniversário! Músicas de parabéns, festa, celebração e momentos especiais. Do pop brasileiro ao rock nacional e clássicos nostálgicos para cantar junto. Ideal para festa de aniversário, bolo, brinde e pista animada. Playlist para comemorar com amigos e família. 🎂✨",
+      "followerCount": 471,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/10zTuwvHGZQ5lHyYpiSToX",
+      "curator": {
+        "id": "sidneybraga.ufsj",
+        "displayName": "Sidney Braga",
+        "profileUrl": "https://open.spotify.com/user/sidneybraga.ufsj",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5xD63DQvv1aePJDrlQXnN9",
+      "name": "Psicodélico Brasileiro",
+      "description": "",
+      "followerCount": 820,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5xD63DQvv1aePJDrlQXnN9",
+      "curator": {
+        "id": "thaizamo",
+        "displayName": "thaizamo",
+        "profileUrl": "https://open.spotify.com/user/thaizamo",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "4sA5MsS2Tlm05TGilimIGj",
+      "name": "MPB - Música Psicodélica Brasileira",
+      "description": "Para uma melhor experiência coma cogumelos! 🍄🎶",
+      "followerCount": 3042,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/4sA5MsS2Tlm05TGilimIGj",
+      "curator": {
+        "id": "juliopunk5",
+        "displayName": "Julio Punk",
+        "profileUrl": "https://open.spotify.com/user/juliopunk5",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "1WK0mTXSEcechjiTG6oTMU",
+      "name": "Dose de autoestima feminina 💅🏽",
+      "description": "",
+      "followerCount": 14962,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/1WK0mTXSEcechjiTG6oTMU",
+      "curator": {
+        "id": "21vheudsiilaicptj34wbyp7i",
+        "displayName": "Ane Karoline",
+        "profileUrl": "https://open.spotify.com/user/21vheudsiilaicptj34wbyp7i",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "2wyeTtittiUWWv2CIWI8xY",
+      "name": "MPB Animado 💚",
+      "description": "Os ritmos mais animados do Brasil. MPB (Música Popular Brasileira), Samba, Tropicália, Rock e Muito Mais! Música Tropical, Samba, Lojas, Música Ambiente, Eventos, Restaurante, Barzinho, Música Animada, MPB Remix, MPB Novas, Música Popular, MPB das Antigas, Melhores da MPB. Playlist: @rafaelinhauser",
+      "followerCount": 14861,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/2wyeTtittiUWWv2CIWI8xY",
+      "curator": {
+        "id": "rafainhauser",
+        "displayName": "Rafael Inhauser",
+        "profileUrl": "https://open.spotify.com/user/rafainhauser",
+        "contactHints": [
+          "@rafaelinhauser"
+        ]
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5B72NpJMRLYVlLyZOL4utM",
+      "name": "Rock Progressivo e Psicodélico Brasileiro",
+      "description": "Rock Progressivo e psicodélico produzido no Brasil. Bandas: Ávora Di Carlla, Bacamarte, A Barca do Sol, Som Imaginário, Queterna Réquiem, O Terço, Únitri, Caravela Escarlate, Ave Sangria, Egberto Gismonti, Secos \u0026amp; Molhados, Sagrado Coração da Terra, ",
+      "followerCount": 1864,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5B72NpJMRLYVlLyZOL4utM",
+      "curator": {
+        "id": "gustavocaverzan",
+        "displayName": "gustavocaverzan",
+        "profileUrl": "https://open.spotify.com/user/gustavocaverzan",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "4gaO9oeLrJpfeMHj4sO3UK",
+      "name": "MPB Tropicália",
+      "description": "",
+      "followerCount": 5931,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/4gaO9oeLrJpfeMHj4sO3UK",
+      "curator": {
+        "id": "feliperbj",
+        "displayName": "feliperbj",
+        "profileUrl": "https://open.spotify.com/user/feliperbj",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "4DACjCNkDLDofp1AE2quQg",
+      "name": "Academia Remix Nacional | MPB Pop Rock | House Music | Vintage Culture Alok Kvsh Bruno Martini",
+      "description": "Treine com Versões Remixadas de Sucessos e Novidades da Música Brasileira. MPB, Nova MPB, Pop, Rock e Indie Nacional. House Music, Techno. Vintage Culture, Alok, Kvsh, Bruno Martini, Cat Dealers, Jetleg, Deeplick, Bhaskar, Breno Miranda, Audax...",
+      "followerCount": 1728,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/4DACjCNkDLDofp1AE2quQg",
+      "curator": {
+        "id": "hknf2cjl00kvv3ekrn4v0wv0j",
+        "displayName": "Brasazul",
+        "profileUrl": "https://open.spotify.com/user/hknf2cjl00kvv3ekrn4v0wv0j",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "54SU5VNF3s3MeyqSP5VdN7",
+      "name": "Psicodelia brasileira",
+      "description": "Playlist apenas para fins de pesquisa e curtição de som. Sem pretensões comerciais.",
+      "followerCount": 7637,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/54SU5VNF3s3MeyqSP5VdN7",
+      "curator": {
+        "id": "alexispxt",
+        "displayName": "Alexis Peixoto",
+        "profileUrl": "https://open.spotify.com/user/alexispxt",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5xQtcT70BxeB5nLrgMxMsi",
+      "name": "Hits Alternativos  Brasileiros -  Indie",
+      "description": "",
+      "followerCount": 2038,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5xQtcT70BxeB5nLrgMxMsi",
+      "curator": {
+        "id": "31u7fet6p5ey72bphkrnhfx3nw3e",
+        "displayName": "Guigo",
+        "profileUrl": "https://open.spotify.com/user/31u7fet6p5ey72bphkrnhfx3nw3e",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "6em2WD2mdxcrSZnmztxDWP",
+      "name": "Puro Rock \u0026 Pop Brasileiro",
+      "description": "",
+      "followerCount": 4235,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/6em2WD2mdxcrSZnmztxDWP",
+      "curator": {
+        "id": "31u7fet6p5ey72bphkrnhfx3nw3e",
+        "displayName": "Guigo",
+        "profileUrl": "https://open.spotify.com/user/31u7fet6p5ey72bphkrnhfx3nw3e",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "1diJyVZWsqBYexfqFknwbr",
+      "name": "Folk Brasileiro",
+      "description": "Playlist Folk Brasileiro Nacional, Nova MPB, Folk Rock, Indie Folk, Rock Rural. As melhores músicas do Folk Brasileiro ",
+      "followerCount": 2712,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/1diJyVZWsqBYexfqFknwbr",
+      "curator": {
+        "id": "e9dogahv8g5bmof8626d547ol",
+        "displayName": "Guantánamo Blog",
+        "profileUrl": "https://open.spotify.com/user/e9dogahv8g5bmof8626d547ol",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "0ySW98M0TE2j64CdoULwqT",
+      "name": "Os melhores blues",
+      "description": "",
+      "followerCount": 40311,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/0ySW98M0TE2j64CdoULwqT",
+      "curator": {
+        "id": "6qz5wnnkz64ybjktn4zcxcmuf",
+        "displayName": "Cristiano",
+        "profileUrl": "https://open.spotify.com/user/6qz5wnnkz64ybjktn4zcxcmuf",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "46IVKjllq8IzPBhFbcOzCv",
+      "name": "Sambas de Enredo 2026 RJ",
+      "description": "Todos os Sambas de Enredo do Carnaval do Rio de Janeiro 2026: Grupo Especial, Série Ouro e Série Prata. ",
+      "followerCount": 16718,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/46IVKjllq8IzPBhFbcOzCv",
+      "curator": {
+        "id": "fx7aw77wuekqbtmtr2wyn1kwl",
+        "displayName": "Lucas Martins",
+        "profileUrl": "https://open.spotify.com/user/fx7aw77wuekqbtmtr2wyn1kwl",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "1NTzjhcXvxC40MZCaLIdGg",
+      "name": "Indie Brasileiro Contemporâneo",
+      "description": "",
+      "followerCount": 3349,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/1NTzjhcXvxC40MZCaLIdGg",
+      "curator": {
+        "id": "312735wlacmbnxw2a5elyfdaoery",
+        "displayName": "Eduardo Mikules",
+        "profileUrl": "https://open.spotify.com/user/312735wlacmbnxw2a5elyfdaoery",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5mJacw8ib00I8nK5z4ttdj",
+      "name": "É o folk brasileiro",
+      "description": "indígenas, africanos, portugueses e imigrantes, em especial árabes, japoneses, ciganos, italianos, alemães, latinos e mais de 100 mil celtas",
+      "followerCount": 85,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5mJacw8ib00I8nK5z4ttdj",
+      "curator": {
+        "id": "raquelbraga242",
+        "displayName": "raquelbraga242",
+        "profileUrl": "https://open.spotify.com/user/raquelbraga242",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "65ybh5ycAvVvKPcgk9igQQ",
+      "name": "Blues Cristão",
+      "description": "Playlist  Du Motawh (Duzão) de músicas gospel em português no estilo Blues",
+      "followerCount": 9836,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/65ybh5ycAvVvKPcgk9igQQ",
+      "curator": {
+        "id": "31ew4bg4bv6tctjguoawwwyoz3fm",
+        "displayName": "Duzão Motawh",
+        "profileUrl": "https://open.spotify.com/user/31ew4bg4bv6tctjguoawwwyoz3fm",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "7BVLa1bHo7bNX7PIYVFZR1",
+      "name": "Rock psicodélico 60s-70s",
+      "description": "",
+      "followerCount": 7181,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/7BVLa1bHo7bNX7PIYVFZR1",
+      "curator": {
+        "id": "12126981825",
+        "displayName": "laguaguadeeraserhead",
+        "profileUrl": "https://open.spotify.com/user/12126981825",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "6RZgNY8jfgTKxLYzmRbRzU",
+      "name": "brasil alternativo",
+      "description": "MPB? Ah, mais ou menos...",
+      "followerCount": 1361,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/6RZgNY8jfgTKxLYzmRbRzU",
+      "curator": {
+        "id": "lilupedra",
+        "displayName": "Luli Pedra",
+        "profileUrl": "https://open.spotify.com/user/lilupedra",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "7v9N5bEQDYVGRBRAjd52dt",
+      "name": "Dark Country Brazil",
+      "description": "Sombras do Sertão ",
+      "followerCount": 721,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/7v9N5bEQDYVGRBRAjd52dt",
+      "curator": {
+        "id": "welbert(mark)",
+        "displayName": "Welbert Caetano",
+        "profileUrl": "https://open.spotify.com/user/welbert(mark)",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "4MijTVVtIK3tZWBBtGf6e7",
+      "name": "Good Vibes Brasil 2026 - Nacionais e Internacionais - Vibe Boa 🎵",
+      "description": "Good Vibes Brasil 2026 - Nacionais e Internacionais - Vibe Boa 🎵 Vibe Boa. Só boas vibrações. Nova MPB 2021 - 2026 Pop MPB Folk Indie Pop Melim Balara Pupila Anavitoria Vitor Kley Tiago Iorc Ana Vilela Música Popular Brasileira Músicas Nacionais Lentas Relaxar Relax",
+      "followerCount": 38808,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/4MijTVVtIK3tZWBBtGf6e7",
+      "curator": {
+        "id": "12143072948",
+        "displayName": "Luccas Trevisani",
+        "profileUrl": "https://open.spotify.com/user/12143072948",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5JD1B15yUGFo4Gd3GuLY3i",
+      "name": "Folk, Rock \u0026 Road",
+      "description": "Músicas para pegar a estrada.",
+      "followerCount": 1548,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5JD1B15yUGFo4Gd3GuLY3i",
+      "curator": {
+        "id": "gutoperim",
+        "displayName": "Gustavo Perim",
+        "profileUrl": "https://open.spotify.com/user/gutoperim",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "3Sdk0dn28WveDo1aaxuVdG",
+      "name": "Tropikalia melhores",
+      "description": "",
+      "followerCount": 40754,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/3Sdk0dn28WveDo1aaxuVdG",
+      "curator": {
+        "id": "xvonaohs4za6fvrt74s21c45c",
+        "displayName": "paloma",
+        "profileUrl": "https://open.spotify.com/user/xvonaohs4za6fvrt74s21c45c",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "3sWazE4iMf2LMR2IMVbklD",
+      "name": "Road Trip  – Hits para Dirigir",
+      "description": "A trilha perfeita para sua road trip em 2025! Hits internacionais e brasileiros, indie, pop, rock e summer vibes para dirigir, curtir a estrada e descobrir novas músicas. Playlist atualizada para quem ama viagem de carro, estrada, hits para dirigir e aventuras musicais.",
+      "followerCount": 2355,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/3sWazE4iMf2LMR2IMVbklD",
+      "curator": {
+        "id": "31qpmuv5iywzs6th43f5jnhuarhu",
+        "displayName": "Vip Music",
+        "profileUrl": "https://open.spotify.com/user/31qpmuv5iywzs6th43f5jnhuarhu",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5a8EJHLtGAxw8sOSrGJlUU",
+      "name": "Viagem na Psicodelia Brasileira",
+      "description": "Psicodelia brasileira em todas as suas cores. Sons experimentais, viagens sonoras e artistas que expandiram os limites da música nacional.",
+      "followerCount": 585,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5a8EJHLtGAxw8sOSrGJlUU",
+      "curator": {
+        "id": "22tjmr4oclcubzcxnc2za3yrq",
+        "displayName": "Carangas Cultural",
+        "profileUrl": "https://open.spotify.com/user/22tjmr4oclcubzcxnc2za3yrq",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "3Czy4GFb9Rvy8fPH0I7jzv",
+      "name": "Country \u0026 bluegrass",
+      "description": "Country \u0026amp; bluegrass",
+      "followerCount": 8346,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/3Czy4GFb9Rvy8fPH0I7jzv",
+      "curator": {
+        "id": "ludvich",
+        "displayName": "Ludvig Tarland",
+        "profileUrl": "https://open.spotify.com/user/ludvich",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5p0E2uysFj3hPYvjmqw540",
+      "name": "Indie psicodélico",
+      "description": "A series of neo psichodelycal rock songs and related",
+      "followerCount": 2309,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5p0E2uysFj3hPYvjmqw540",
+      "curator": {
+        "id": "ifernandezgranja",
+        "displayName": "Santi Castellano",
+        "profileUrl": "https://open.spotify.com/user/ifernandezgranja",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5ORfC7jWgamRBrS8zbcXQA",
+      "name": "Pop Rock Nacional - Mais Tocadas nas Radios nos Anos 80/90/2000",
+      "description": "Sucessos nacionais do pop rock no Brasil dos anos 80, 90 e 2000. Os Maiores e Mais Tocados do Brasil nas Rádios Anos 70, 80, 90 e 2000 de artistas como Charlie Brown Jr, Pitty, Skank, O Rappa, Capital Inicial, Legiao Urbana. Lulu Santos, Skank, Nando Reis, Jota Quest, Cassia Eller, CPM 22 e mto mais",
+      "followerCount": 12034,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5ORfC7jWgamRBrS8zbcXQA",
+      "curator": {
+        "id": "leorocha2",
+        "displayName": "Leo Rocha",
+        "profileUrl": "https://open.spotify.com/user/leorocha2",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "2NA2nHKCm505bmgFifo4J8",
+      "name": "FOLK GOSPEL BRASILEIRO",
+      "description": "Para colaborações envie um DM no Instagram @gabriellmirand",
+      "followerCount": 1407,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/2NA2nHKCm505bmgFifo4J8",
+      "curator": {
+        "id": "gabriellmirand",
+        "displayName": "Gabriel",
+        "profileUrl": "https://open.spotify.com/user/gabriellmirand",
+        "contactHints": [
+          "@gabriellmirand"
+        ]
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5Qxsrhxh0wNAL7elB9Pd8W",
+      "name": "Rock Alternativo Nacional Brasileiro - Indie Rock Brasil",
+      "description": "Rock Alternativo Nacional Brasileiro | Far From Alaska | Menores Atos | Go Home | Vivendo do Ócio | Indie Rock Brasil | Rock Nacional | Indie Tupiniquim | Lupa | Ego Kill Talent | Molho Negro | Vespas Mandarinas | Autoramas | Lado B do Rock | Lado C |",
+      "followerCount": 773,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5Qxsrhxh0wNAL7elB9Pd8W",
+      "curator": {
+        "id": "r15ze06v7ekcym93ysc1dadny",
+        "displayName": "Rebeca Nardoni Vieira",
+        "profileUrl": "https://open.spotify.com/user/r15ze06v7ekcym93ysc1dadny",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "4moDPci3taJgqVWMiylXi9",
+      "name": "Folk Brasil - As Melhores",
+      "description": "Folk brasileiro, indie folk, folk nacional, MPB. Capa: Vanguart. Atualização 2024. As melhores, mais tocadas, lançamentos. Músicas para viagem, bares, lojas e restaurantes. Outro Eu, Vanguart, Suricato, Legião Urbana, Milton, Raul Seixas, Tiê.",
+      "followerCount": 1245,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/4moDPci3taJgqVWMiylXi9",
+      "curator": {
+        "id": "buu1xiws1kb0bqg9wwbopb5yo",
+        "displayName": "Melhor Opção",
+        "profileUrl": "https://open.spotify.com/user/buu1xiws1kb0bqg9wwbopb5yo",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "0McT9GeaElQ93xFBGFsHba",
+      "name": "Rock psicodélico brasileiro",
+      "description": "",
+      "followerCount": 874,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/0McT9GeaElQ93xFBGFsHba",
+      "curator": {
+        "id": "12166142954",
+        "displayName": "Matheus Portela",
+        "profileUrl": "https://open.spotify.com/user/12166142954",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "7lX4P1Sa3vrVjNP4PigjJy",
+      "name": "Autoestima \u0026 Autoconfiança💄💋",
+      "description": "",
+      "followerCount": 12840,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/7lX4P1Sa3vrVjNP4PigjJy",
+      "curator": {
+        "id": "31cqsks25gx6fdyjtzlcggyonrsi",
+        "displayName": "Barletoxs.",
+        "profileUrl": "https://open.spotify.com/user/31cqsks25gx6fdyjtzlcggyonrsi",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "7njwlT5BRtUKTFaKkOvo6u",
+      "name": "Tão natural quanto a luz do dia",
+      "description": "Playlist com música brasileira pra todos os gostos,com um gostinho de artistas independentes. Ideal para o churras com os brother,curtir a maresia ou pq não ir pro trampo relaxado. Fortalece com o follow, é nóis!",
+      "followerCount": 11970,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/7njwlT5BRtUKTFaKkOvo6u",
+      "curator": {
+        "id": "theleotrev",
+        "displayName": "Leonardo Trevisan",
+        "profileUrl": "https://open.spotify.com/user/theleotrev",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "0ZdHI5yqWcX66Fk5D05zpP",
+      "name": "Indie Rock Brasileiro",
+      "description": "Rock, MPB, Pop Rock e Indie Rock Brasileiro",
+      "followerCount": 1358,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/0ZdHI5yqWcX66Fk5D05zpP",
+      "curator": {
+        "id": "31hdhoocvpkwzdkh3z7bidvitvhm",
+        "displayName": "Léo Araujo",
+        "profileUrl": "https://open.spotify.com/user/31hdhoocvpkwzdkh3z7bidvitvhm",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5hQnXiWZcz7jJPJot86eEq",
+      "name": "Folk Rock - As Melhores",
+      "description": "O melhor do folk rock internacional e nacional - Atualização 2025. Indie Folk, Folk alternativo, Folk Brasil. Clássicos, mais tocadas e lançamentos. Viagem de carro. Road trip. Músicas para bares, lojas, restaurantes e viagem. The Lumineers, Vance Joy, Edward Sharpe, Bob Dylan, Mumford \u0026amp; Songs.",
+      "followerCount": 3119,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5hQnXiWZcz7jJPJot86eEq",
+      "curator": {
+        "id": "tf3pyu1agv05xhdnihpctg47u",
+        "displayName": "LMG",
+        "profileUrl": "https://open.spotify.com/user/tf3pyu1agv05xhdnihpctg47u",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "3hQPSpFc12Iqx1MPKCiUwo",
+      "name": "Psicodelia Brasileira 🍄",
+      "description": "",
+      "followerCount": 6009,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/3hQPSpFc12Iqx1MPKCiUwo",
+      "curator": {
+        "id": "315skjcnuidv37em7buqx5jlx2fy",
+        "displayName": "Girls In Green",
+        "profileUrl": "https://open.spotify.com/user/315skjcnuidv37em7buqx5jlx2fy",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "5iTxmNEVfusY9Co7Ck2KOB",
+      "name": "MPB😭💕",
+      "description": "",
+      "followerCount": 27332,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/5iTxmNEVfusY9Co7Ck2KOB",
+      "curator": {
+        "id": "31qqzvpfxsdkmmvk2mjy3kiulq4u",
+        "displayName": "Clarisse",
+        "profileUrl": "https://open.spotify.com/user/31qqzvpfxsdkmmvk2mjy3kiulq4u",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "3sMGTKEq5z716hVz61maJG",
+      "name": "Brasil Remix - MPB Pop Rock Nacional | House Music | Vintage Culture Alok Kvsh Bruno Martini Jetleg",
+      "description": "Versões Remixadas de Sucessos e Novidades da Música Brasileira. MPB, Nova MPB, Pop, Rock e Indie Nacional. House Music, Techno. Vintage Culture, Alok, Kvsh, Bruno Martini, Cat Dealers, Jetleg, Deeplick, Bhaskar, Breno Miranda, Audax...",
+      "followerCount": 5359,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/3sMGTKEq5z716hVz61maJG",
+      "curator": {
+        "id": "hknf2cjl00kvv3ekrn4v0wv0j",
+        "displayName": "Brasazul",
+        "profileUrl": "https://open.spotify.com/user/hknf2cjl00kvv3ekrn4v0wv0j",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    }
+  ]
+}

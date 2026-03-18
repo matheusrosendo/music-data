@@ -15,8 +15,6 @@ type Config struct {
 	PlaylistsOutputDir  string
 	MinFollowers        int
 	MaxFollowers        int
-	MinTracks           int
-	SampleTracksCount   int
 	Market              string
 }
 
@@ -27,15 +25,13 @@ func Load(envPath string) (*Config, error) {
 	}
 
 	cfg := &Config{
-		SpotifyClientID:     getEnv("SPOTIFY_CLIENT_ID", ""),
-		SpotifyClientSecret: getEnv("SPOTIFY_CLIENT_SECRET", ""),
+		SpotifyClientID:     os.Getenv("SPOTIFY_CLIENT_ID"),
+		SpotifyClientSecret: os.Getenv("SPOTIFY_CLIENT_SECRET"),
 		KeywordsFile:        getEnv("KEYWORDS_FILE", "./keywords.json"),
 		PlaylistsOutputDir:  getEnv("PLAYLISTS_OUTPUT_DIR", "./output/playlists"),
 		MinFollowers:        getEnvInt("MIN_FOLLOWERS", 50),
 		MaxFollowers:        getEnvInt("MAX_FOLLOWERS", 50000),
-		MinTracks:           getEnvInt("MIN_TRACKS", 10),
-		SampleTracksCount:   getEnvInt("SAMPLE_TRACKS_COUNT", 5),
-		Market:              getEnv("MARKET", "BR"),
+		Market:              getEnv("MARKET", "US"),
 	}
 
 	if err := cfg.Validate(); err != nil {
@@ -57,12 +53,6 @@ func (c *Config) Validate() error {
 	}
 	if c.MaxFollowers <= c.MinFollowers {
 		return fmt.Errorf("MAX_FOLLOWERS must be > MIN_FOLLOWERS")
-	}
-	if c.MinTracks < 0 {
-		return fmt.Errorf("MIN_TRACKS must be >= 0")
-	}
-	if c.SampleTracksCount < 0 {
-		return fmt.Errorf("SAMPLE_TRACKS_COUNT must be >= 0")
 	}
 	return nil
 }

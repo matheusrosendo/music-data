@@ -44,6 +44,10 @@ func (c *Client) refreshToken() error {
 	return nil
 }
 
+func (c *Client) GetToken() string {
+	return c.token
+}
+
 func authenticate(clientID, clientSecret string) (string, error) {
 	data := url.Values{}
 	data.Set("grant_type", "client_credentials")

@@ -1,13 +1,14 @@
 package spotify
 
 import (
+	"curator-finder/models"
 	"encoding/json"
 	"fmt"
-	"curator-finder/models"
 )
 
 func (c *Client) GetPlaylistDetails(playlistID string) (*models.SpotifyPlaylistFull, error) {
-	playlistURL := fmt.Sprintf("https://api.spotify.com/v1/playlists/%s?fields=id,name,description,owner,tracks.total,tracks.items(added_at,track(id,name,artists)),external_urls,followers,snapshot_id", playlistID)
+	// Request playlist with market parameter to access tracks
+	playlistURL := fmt.Sprintf("https://api.spotify.com/v1/playlists/%s?market=BR&limit=100", playlistID)
 
 	resp, body, err := c.makeRequest(playlistURL)
 	if err != nil {
