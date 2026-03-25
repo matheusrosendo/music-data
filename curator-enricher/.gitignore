@@ -1,6 +1,5 @@
 node_modules/
 dist/
 .env
-*.enriched.json
 .cache/
 *.log

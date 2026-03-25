@@ -1,0 +1,37 @@
+{
+  "searchDate": "2026-03-18",
+  "playlists": [
+    {
+      "id": "46IVKjllq8IzPBhFbcOzCv",
+      "name": "Sambas de Enredo 2026 RJ",
+      "description": "Todos os Sambas de Enredo do Carnaval do Rio de Janeiro 2026: Grupo Especial, Série Ouro e Série Prata. ",
+      "followerCount": 16718,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/46IVKjllq8IzPBhFbcOzCv",
+      "curator": {
+        "id": "fx7aw77wuekqbtmtr2wyn1kwl",
+        "displayName": "Lucas Martins",
+        "profileUrl": "https://open.spotify.com/user/fx7aw77wuekqbtmtr2wyn1kwl",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    },
+    {
+      "id": "1NTzjhcXvxC40MZCaLIdGg",
+      "name": "Indie Brasileiro Contemporâneo",
+      "description": "",
+      "followerCount": 3349,
+      "trackCount": 0,
+      "lastUpdated": "",
+      "spotifyUrl": "https://open.spotify.com/playlist/1NTzjhcXvxC40MZCaLIdGg",
+      "curator": {
+        "id": "312735wlacmbnxw2a5elyfdaoery",
+        "displayName": "Eduardo Mikules",
+        "profileUrl": "https://open.spotify.com/user/312735wlacmbnxw2a5elyfdaoery",
+        "contactHints": []
+      },
+      "sampleTracks": []
+    }
+  ]
+}
